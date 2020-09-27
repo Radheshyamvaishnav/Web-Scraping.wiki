@@ -1,6 +1,4 @@
 # WEB SCRAPING
-
-<br>
 <br>
 
 ### Introduction<hr />
