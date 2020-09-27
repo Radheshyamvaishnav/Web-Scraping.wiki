@@ -85,3 +85,5 @@ LinkedIn and Facebook are two of the leading social media platforms with huge us
 
 However, there are certain issues that render LinkedIn and Facebook scraping not feasible. They disallow bots in their robots.txt file. Both LinkedIn and Facebook have a massive amount of user-generated content. And they are not happy with sharing this data with anonymous businesses who might be looking to improve their operations using the same. Robots.txt is a file used by websites to communicate with web crawling bots about how they (bots) can access the data available on the website. Unfortunately, LinkedIn and Facebook deny access to bots in their robots file which means, you cannot crawl data from them by any automated means. Also, there are legal complications. When a website blocks access to crawlers, the ethical thing to do is leave that site and look for alternative sources.
 
+
+
